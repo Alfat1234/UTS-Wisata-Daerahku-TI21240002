@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detail Wisata</title>
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script src="/assets/js/script.js" defer></script>
+</head>
+<body>
+
+<header>
+  <h1>Detail Wisata</h1>
+
+  <nav>
+    <a href="destinasi.html"><img src="assets/img/bg.jpg" alt="Destinasi">Destinasi</a>
+    <a href="galeri.html"><img src="assets/img/glr.jpg" alt="Galeri">Galeri</a>
+    <a href="kontak.html"><img src="assets/img/con.png" alt="Kontak">Kontak</a>
+    <a href="index.html"><img src="assets/img/ber.jpg" alt="Beranda">Beranda</a>
+  </nav>
+</header>
+
+<div class="destinasi-wrapper container py-4">
+  <section class="card-destinasi">
+    <img src="assets/img/wia4.jpg" class="w-100 rounded mb-3" alt="">
+    <p>Gunung Indah menawarkan panorama mempesona, cocok bagi pencinta alam.</p>
+
+    <h4>Info Cuaca 🌤️</h4>
+    <p id="cuaca1">Cerah, 26°C</p>
+
+    <h4>Estimasi Biaya Perjalanan</h4>
+    <label for="jarak1">Jarak (km):</label>
+    <input type="number" id="jarak1" class="form-control w-50 d-inline">
+    <button onclick="hitungBiaya('jarak1','hasil1')" class="btn btn-primary ms-2">Hitung</button>
+    <p id="hasil1" class="mt-2 fw-bold"></p>
+  </section>
+
+  <section class="card-destinasi">
+    <img src="assets/img/gili-trawangan.jpg" class="w-100 rounded mb-3" alt="Gili Trawangan">
+    <p>Gili Trawangan terkenal dengan pantainya yang indah, air laut yang jernih, dan suasana tropis yang menenangkan.</p>
+
+    <h4>Info Cuaca 🌤️</h4>
+    <p id="cuaca2">Cerah, 30°C</p>
+
+    <h4>Estimasi Biaya Perjalanan</h4>
+    <label for="jarak2">Jarak (km):</label>
+    <input type="number" id="jarak2" class="form-control w-50 d-inline">
+    <button onclick="hitungBiaya('jarak2','hasil2')" class="btn btn-primary ms-2">Hitung</button>
+    <p id="hasil2" class="mt-2 fw-bold"></p>
+  </section>
+
+  <section class="card-destinasi">
+    <img src="assets/img/gili-trawangan.jpg" class="w-100 rounded mb-3" alt="Gili Trawangan">
+    <p>Gili Trawangan terkenal dengan pantainya yang indah, air laut yang jernih, dan suasana tropis yang menenangkan.</p>
+
+    <h4>Info Cuaca 🌤️</h4>
+    <p id="cuaca3">Cerah, 30°C</p>
+
+    <h4>Estimasi Biaya Perjalanan</h4>
+    <label for="jarak3">Jarak (km):</label>
+    <input type="number" id="jarak3" class="form-control w-50 d-inline">
+    <button onclick="hitungBiaya('jarak3','hasil3')" class="btn btn-primary ms-2">Hitung</button>
+    <p id="hasil3" class="mt-2 fw-bold"></p>
+  </section>
+</div>
+
+<footer>
+  <p>&copy; 2025 Wisata Daerahku</p>
+</footer>
+
+</body>
+</html>

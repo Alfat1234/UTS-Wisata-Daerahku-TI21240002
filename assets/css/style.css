@@ -1,0 +1,241 @@
+/* === BODY === */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(rgba(25, 40, 25, 0.9), rgba(25, 40, 25, 0.9)),
+              url('/assets/img/fot1.jpg') no-repeat center center fixed;
+  background-size: cover;
+  color: #e8f0d9;
+  margin: 0;
+  padding: 0;
+}
+
+/* === HEADER === */
+header {
+  background: linear-gradient(135deg, #3f5d2f, #6e8b4a);
+  color: #f5f5dc;
+  text-align: center;
+  padding: 2rem 1rem;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+  position: relative;
+  z-index: 10;
+}
+
+header h1 {
+  font-size: 2rem;
+  letter-spacing: 1px;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.4);
+  margin-bottom: 1rem;
+  animation: fadeInDown 1s ease;
+}
+
+header p {
+  font-style: italic;
+  font-size: 1.1rem;
+  color: #d9e8c7;
+  animation: fadeInUp 1.2s ease;
+}
+
+/* === NAVBAR === */
+header nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 35px;
+  margin-top: 1rem;
+  animation: fadeIn 1.5s ease;
+}
+
+header nav a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #f0f5e1;
+  text-decoration: none;
+  font-weight: 600;
+  text-transform: capitalize;
+  font-size: 0.95rem;
+  transition: all 0.4s ease;
+  position: relative;
+}
+
+header nav a img {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 6px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 0 8px rgba(255,255,255,0.2);
+  transition: all 0.3s ease;
+}
+
+header nav a:hover img {
+  transform: scale(1.15) rotate(5deg);
+  box-shadow: 0 0 15px rgba(180, 255, 180, 0.6);
+}
+
+header nav a:hover {
+  color: #b6ffb6;
+  transform: translateY(-3px);
+}
+
+/* === HERO === */
+.hero {
+  background: url('/assets/img/fot1.jpg') center/cover no-repeat;
+  height: 60vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  margin: 2rem auto;
+  width: 90%;
+  max-width: 1200px;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: brightness(0.9);
+}
+
+.hero h2 {
+  position: relative;
+  color: #f5f5dc;
+  font-size: 2.8rem;
+  text-align: center;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.8);
+  animation: fadeIn 1.5s ease;
+}
+
+/* === CARD DESTINASI === */
+.destinasi-wrapper {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin: 3rem auto;
+  max-width: 1100px;
+}
+
+.card-destinasi {
+  width: 320px;
+  background: linear-gradient(145deg, #3b4a3b, #2c382b);
+  border: 1px solid #4e5d47;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+  transition: all 0.4s ease;
+  overflow: hidden;
+}
+
+.card-destinasi:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.4);
+}
+
+.card-destinasi img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-bottom: 2px solid #6e8b4a;
+}
+
+.card-destinasi h4 {
+  color: #c0e5a1;
+  margin: 1rem;
+}
+
+.card-destinasi p {
+  color: #e0e8d4;
+  margin: 0 1rem 1.2rem;
+  font-size: 0.95rem;
+}
+
+/* === GALERI === */
+#galeri img {
+  transition: all 0.4s ease;
+  border-radius: 12px;
+}
+
+#galeri img:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 20px rgba(163, 194, 147, 0.7);
+}
+
+/* === FORM === */
+form {
+  background: rgba(43, 47, 37, 0.9);
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 1px solid #4e5d47;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  color: #e8f0d9;
+  max-width: 600px;
+  margin: 2rem auto;
+}
+
+/* === BUTTON === */
+.btn {
+  background: linear-gradient(to right, #6e8b4a, #4b6b3a);
+  color: #f5f5dc;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: linear-gradient(to right, #4b6b3a, #6e8b4a);
+  box-shadow: 0 0 15px rgba(163, 194, 147, 0.6);
+  transform: scale(1.05);
+}
+
+/* === FOOTER === */
+footer {
+  background: linear-gradient(to right, #2f3e26, #3f5330);
+  color: #cde3b1;
+  text-align: center;
+  padding: 1.2rem;
+  border-top: 1px solid #4e5d47;
+  margin-top: 3rem;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+}
+
+footer a {
+  color: #e8f0d9;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+footer a:hover {
+  color: #a8e6a3;
+  text-decoration: underline;
+}
+
+/* === ANIMASI === */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  header h1 { font-size: 1.5rem; }
+  .hero h2 { font-size: 1.8rem; }
+  .card-destinasi { width: 90%; }
+}
