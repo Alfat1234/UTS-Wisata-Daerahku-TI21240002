@@ -11,7 +11,6 @@
 
 <header>
   <h1>Detail Wisata</h1>
-
   <nav>
     <a href="destinasi.html"><img src="assets/img/bg.jpg" alt="Destinasi">Destinasi</a>
     <a href="galeri.html"><img src="assets/img/glr.jpg" alt="Galeri">Galeri</a>
@@ -21,13 +20,12 @@
 </header>
 
 <div class="destinasi-wrapper container py-4">
+  <!-- Card 1 -->
   <section class="card-destinasi">
     <img src="assets/img/wia4.jpg" class="w-100 rounded mb-3" alt="">
     <p>Gunung Indah menawarkan panorama mempesona, cocok bagi pencinta alam.</p>
-
     <h4>Info Cuaca 🌤️</h4>
     <p id="cuaca1">Cerah, 26°C</p>
-
     <h4>Estimasi Biaya Perjalanan</h4>
     <label for="jarak1">Jarak (km):</label>
     <input type="number" id="jarak1" class="form-control w-50 d-inline">
@@ -35,13 +33,12 @@
     <p id="hasil1" class="mt-2 fw-bold"></p>
   </section>
 
+  <!-- Card 2 -->
   <section class="card-destinasi">
-    <img src="assets/img/gili-trawangan.jpg" class="w-100 rounded mb-3" alt="Gili Trawangan">
-    <p>Gili Trawangan terkenal dengan pantainya yang indah, air laut yang jernih, dan suasana tropis yang menenangkan.</p>
-
+    <img src="assets/img/wis1.jpg" class="w-100 rounded mb-3" alt="Pantai Sumbawa">
+    <p>Pantai Sumbawa menyuguhkan pasir putih halus dan air laut jernih yang menawan.</p>
     <h4>Info Cuaca 🌤️</h4>
     <p id="cuaca2">Cerah, 30°C</p>
-
     <h4>Estimasi Biaya Perjalanan</h4>
     <label for="jarak2">Jarak (km):</label>
     <input type="number" id="jarak2" class="form-control w-50 d-inline">
@@ -49,18 +46,95 @@
     <p id="hasil2" class="mt-2 fw-bold"></p>
   </section>
 
+  <!-- Card 3 -->
   <section class="card-destinasi">
-    <img src="assets/img/gili-trawangan.jpg" class="w-100 rounded mb-3" alt="Gili Trawangan">
-    <p>Gili Trawangan terkenal dengan pantainya yang indah, air laut yang jernih, dan suasana tropis yang menenangkan.</p>
-
+    <img src="assets/img/fot1.jpg" class="w-100 rounded mb-3" alt="Air Terjun">
+    <p>Air terjun yang di kenal sejuk nyaman dan damai</p>
     <h4>Info Cuaca 🌤️</h4>
     <p id="cuaca3">Cerah, 30°C</p>
-
     <h4>Estimasi Biaya Perjalanan</h4>
     <label for="jarak3">Jarak (km):</label>
     <input type="number" id="jarak3" class="form-control w-50 d-inline">
     <button onclick="hitungBiaya('jarak3','hasil3')" class="btn btn-primary ms-2">Hitung</button>
     <p id="hasil3" class="mt-2 fw-bold"></p>
+  </section>
+
+  <!-- Card 4 -->
+  <section class="card-destinasi">
+    <img src="assets/img/danau.jpg" class="w-100 rounded mb-3" alt="Danau">
+    <p>Nikmati Keindahan Sunset Danau Lebo</p>
+    <h4>Info Cuaca 🌤️</h4>
+    <p id="cuaca4">Cerah, 29°C</p>
+    <h4>Estimasi Biaya Perjalanan</h4>
+    <label for="jarak4">Jarak (km):</label>
+    <input type="number" id="jarak4" class="form-control w-50 d-inline">
+    <button onclick="hitungBiaya('jarak4','hasil4')" class="btn btn-primary ms-2">Hitung</button>
+    <p id="hasil4" class="mt-2 fw-bold"></p>
+  </section>
+
+  <!-- Card 5 -->
+  <section class="card-destinasi">
+    <img src="assets/img/kuliner.jpg" class="w-100 rounded mb-3" alt="Wisata Kuliner">
+    <p>Air Terjun Madu menyuguhkan pemandangan alami dengan gemericik air yang menenangkan.</p>
+    <h4>Info Cuaca 🌤️</h4>
+    <p id="cuaca5">Berawan, 27°C</p>
+    <h4>Estimasi Biaya Perjalanan</h4>
+    <label for="jarak5">Jarak (km):</label>
+    <input type="number" id="jarak5" class="form-control w-50 d-inline">
+    <button onclick="hitungBiaya('jarak5','hasil5')" class="btn btn-primary ms-2">Hitung</button>
+    <p id="hasil5" class="mt-2 fw-bold"></p>
+  </section>
+
+  <!-- Card 6 -->
+  <section class="card-destinasi">
+    <img src="assets/img/istana.jpg" class="w-100 rounded mb-3" alt="istana Tua Dalam Loka">
+    <p>Nikmati sejarah di istana tua dalam loka</p>
+    <h4>Info Cuaca 🌤️</h4>
+    <p id="cuaca6">Cerah Berawan, 28°C</p>
+    <h4>Estimasi Biaya Perjalanan</h4>
+    <label for="jarak6">Jarak (km):</label>
+    <input type="number" id="jarak6" class="form-control w-50 d-inline">
+    <button onclick="hitungBiaya('jarak6','hasil6')" class="btn btn-primary ms-2">Hitung</button>
+    <p id="hasil6" class="mt-2 fw-bold"></p>
+  </section>
+
+  <!-- Card 7 -->
+  <section class="card-destinasi">
+    <img src="assets/img/bukit.jpg" class="w-100 rounded mb-3" alt="Bukit Mantar">
+    <p>Pemandangan indah dengan warna-warna alami yang memanjakan mata.</p>
+    <h4>Info Cuaca 🌤️</h4>
+    <p id="cuaca7">Cerah, 31°C</p>
+    <h4>Estimasi Biaya Perjalanan</h4>
+    <label for="jarak7">Jarak (km):</label>
+    <input type="number" id="jarak7" class="form-control w-50 d-inline">
+    <button onclick="hitungBiaya('jarak7','hasil7')" class="btn btn-primary ms-2">Hitung</button>
+    <p id="hasil7" class="mt-2 fw-bold"></p>
+  </section>
+
+  <!-- Card 8 -->
+  <section class="card-destinasi">
+    <img src="assets/img/pendekar.jpg" class="w-100 rounded mb-3" alt="pendekar berkuda">
+    <p>Rasakan Hawa yang sangat sejuk</p>
+    <h4>Info Cuaca 🌤️</h4>
+    <p id="cuaca8">Berawan, 25°C</p>
+    <h4>Estimasi Biaya Perjalanan</h4>
+    <label for="jarak8">Jarak (km):</label>
+    <input type="number" id="jarak8" class="form-control w-50 d-inline">
+    <button onclick="hitungBiaya('jarak8','hasil8')" class="btn btn-primary ms-2">Hitung</button>
+    <p id="hasil8" class="mt-2 fw-bold"></p>
+  </section>
+
+  <!-- Card 9 -->
+  <section class="card-destinasi">
+    <img src="assets/img/kenawa.jpg" class="w-100 rounded mb-3" alt="Pulau kenawa">
+    <p>Rasakan Kesejukan Di Pulau Kenawa</p>
+    <h4>Info Cuaca 🌤️</h4>
+    <p id="cuaca9">Cerah, 29°C</p>
+    <h4>Estimasi Biaya Perjalanan</h4>
+    <label for="jarak9">Jarak (km):</label>
+    <input type="number" id="jarak9" class="form-control w-50 d-inline">
+    <button onclick="hitungBiaya('jarak9','hasil9')" class="btn btn-primary ms-2">Hitung</button>
+    <p id="hasil9" class="mt-2 fw-bold"></p>
   </section>
 </div>
 

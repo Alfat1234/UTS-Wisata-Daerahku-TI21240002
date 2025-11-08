@@ -46,16 +46,17 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 // ========== HITUNG BIAYA ==========
-function hitungBiaya() {
-  const jarak = parseFloat(document.getElementById("jarak").value);
+function hitungBiaya(jarakId, hasilId) {
+  const jarak = parseFloat(document.getElementById(jarakId).value);
   if (isNaN(jarak) || jarak <= 0) {
     alert("Masukkan jarak yang valid!");
     return;
   }
   const biaya = jarak * 2000;
-  document.getElementById("hasil").innerText =
-    `Estimasi biaya perjalanan: Rp ${biaya.toLocaleString()}`;
+  document.getElementById(hasilId).innerText =
+    `Estimasi biaya perjalanan: Rp ${biaya.toLocaleString("id-ID")}`;
 }
+
 
 // ========== TOGGLE GALERI ==========
 function toggleGaleri() {
